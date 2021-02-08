@@ -1,7 +1,7 @@
 
 # ChIPsim Guide
 
-* download the [ChIPsim code](https://github.com/moulos-lab/meta-caller/tree/main/ChIPsim)
+* download the [ChIPsim code](https://github.com/moulos-lab/meta-caller/blob/main/chipsim.zip)
 
 * All the chromosome files must be in the same directory, FASTA format and have the chr?**.fa** extension, in order to be accepted. The chr? part will be used to create the **_chr?.fastq_** and **_control_chr?.fastq_** files in the same directory. 
 
